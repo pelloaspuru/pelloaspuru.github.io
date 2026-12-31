@@ -27,7 +27,7 @@ text-align: justify
 <dl>
   <dd class="indented">
     I am an Assistant Professor at the <a href="https://econ.univie.ac.at" target="_blank">Department of Economics at the University of Vienna</a> (non-tenure track).
-    I work on energy, environmental and political economy issues using the empirical industrial organization toolkit. 
+    I work on energy, environmental and political economy issues using the empirical industrial organization toolkit. I will be visiting the Cowles Foundation at Yale University from early February to early April.
     <!-- I just completed my PhD in Economics at <a href="https://www.cemfi.es/" target="_blank">CEMFI</a>. -->
     You can find my <strong><a href="resume/pello_resume.pdf" target="_blank">CV here</a></strong>.
   </dd>
